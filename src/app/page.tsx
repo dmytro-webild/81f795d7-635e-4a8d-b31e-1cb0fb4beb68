@@ -101,7 +101,7 @@ export default function LandingPage() {
   <div id="booking" data-section="booking">
       <ContactSplitForm
       useInvertedBackground={false}
-      title="Ready to Book?"
+      title="Get Your Free Tinting Quote"
       description="We are ready to tint your vehicle. Fill out the details below to secure your appointment time."
       inputs={[
         { name: "name", type: "text", placeholder: "Full Name", required: true },
