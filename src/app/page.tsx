@@ -101,16 +101,15 @@ export default function LandingPage() {
   <div id="booking" data-section="booking">
       <ContactSplitForm
       useInvertedBackground={false}
-      title="Schedule Your Tint Today"
-      description="Fill out the form below to book your appointment."
+      title="Ready to Book?"
+      description="We are ready to tint your vehicle. Fill out the details below to secure your appointment time."
       inputs={[
-        { name: "name", type: "text", placeholder: "Name", required: true },
-        { name: "phone", type: "tel", placeholder: "Phone", required: true },
-        { name: "email", type: "email", placeholder: "Email", required: true },
-        { name: "vehicle", type: "text", placeholder: "Vehicle Type", required: true },
+        { name: "name", type: "text", placeholder: "Full Name", required: true },
+        { name: "phone", type: "tel", placeholder: "Phone Number", required: true },
+        { name: "vehicle", type: "text", placeholder: "Vehicle Make & Model", required: true },
       ]}
       textarea={{
-        name: "notes",        placeholder: "Preferred date & time / Service details",        rows: 4,
+        name: "notes",        placeholder: "What date and time works best for you? Any specific tint requests?",        rows: 4,
         required: true,
       }}
       imageSrc="http://img.b2bpic.net/free-photo/high-angle-new-car-available-selling_23-2148332890.jpg"
