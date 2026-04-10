@@ -42,7 +42,7 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardRotatedCarousel
       background={{ variant: "gradient-bars" }}
-      title="Premium Window Tinting"
+      title="Drive Cooler with Premium Window Tinting"
       description="Protect your vehicle's interior and drive in comfort with professional, precision window tinting that lasts."
       tag="5-Star Local Service"
       buttons={[
