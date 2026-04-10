@@ -67,9 +67,9 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       features={[
-        { id: "f1", title: "Car Window Tinting", descriptions: ["High performance films", "Industry leading standard"], imageSrc: "http://img.b2bpic.net/free-vector/neon-car-wash-sign-collection_23-2148158998.jpg" },
-        { id: "f2", title: "Ceramic Tint", descriptions: ["Superior heat rejection", "Maximum UV protection"], imageSrc: "http://img.b2bpic.net/free-photo/artistic-blurry-colorful-wallpaper-background_58702-8584.jpg" },
-        { id: "f3", title: "Tint Removal", descriptions: ["Safe film removal", "Restoring factory glass"], imageSrc: "http://img.b2bpic.net/free-vector/performance-meter-fire_78370-8346.jpg" },
+        { id: "f1", title: "Car Window Tinting", descriptions: ["Industry-leading, long-lasting tint films that block 99% of UV rays", "Industry leading standard"], imageSrc: "http://img.b2bpic.net/free-vector/neon-car-wash-sign-collection_23-2148158998.jpg" },
+        { id: "f2", title: "Ceramic Tint", descriptions: ["Advanced nano-ceramic technology for superior heat rejection", "Maximum UV protection"], imageSrc: "http://img.b2bpic.net/free-photo/artistic-blurry-colorful-wallpaper-background_58702-8584.jpg" },
+        { id: "f3", title: "Tint Removal", descriptions: ["Professional and safe film removal to protect your glass", "Restoring factory glass"], imageSrc: "http://img.b2bpic.net/free-vector/performance-meter-fire_78370-8346.jpg" },
       ]}
       title="Our Professional Services"
       description="We use high-quality materials to ensure your car looks great and stays cool."
