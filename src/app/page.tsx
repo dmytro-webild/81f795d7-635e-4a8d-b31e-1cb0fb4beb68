@@ -46,7 +46,7 @@ export default function LandingPage() {
       description="Fast, affordable, and professional tint services you can trust. Enhance your car’s privacy and protection with expert craftsmanship."
       tag="5-Star Local Service"
       buttons={[
-        { text: "Book Appointment", href: "#booking" },
+        { text: "Book Your Tint", href: "#booking" },
         { text: "Get a Quote", href: "#contact" },
       ]}
       carouselItems={[
