@@ -43,7 +43,7 @@ export default function LandingPage() {
       <HeroBillboardRotatedCarousel
       background={{ variant: "gradient-bars" }}
       title="Premium Window Tinting"
-      description="We provide high-quality automotive window tinting designed to enhance your vehicle’s appearance, comfort, and protection. As a locally trusted business, we focus on precision, durability, and customer satisfaction—delivering clean installs and reliable service every time. Whether you’re looking to reduce heat, block UV rays, or upgrade your car’s look, we make the process fast, simple, and professional.."
+      description="Protect your vehicle's interior and drive in comfort with professional, precision window tinting that lasts."
       tag="5-Star Local Service"
       buttons={[
         { text: "Book Your Tint", href: "#booking" },
