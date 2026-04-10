@@ -5,7 +5,7 @@ import ReactLenis from "lenis/react";
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FeatureCardTwentySeven from '@/components/sections/feature/FeatureCardTwentySeven';
 import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
-import HeroBillboardRotatedCarousel from '@/components/sections/hero/HeroBillboardRotatedCarousel';
+import HeroBillboard from '@/components/sections/hero/HeroBillboard';
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import TestimonialCardSixteen from '@/components/sections/testimonial/TestimonialCardSixteen';
 import { Star } from "lucide-react";
@@ -40,7 +40,7 @@ export default function LandingPage() {
   </div>
 
   <div id="hero" data-section="hero">
-      <HeroBillboardRotatedCarousel
+      <HeroBillboard
       background={{ variant: "gradient-bars" }}
       title="Drive Cooler with Premium Window Tinting"
       description="Protect your vehicle's interior and drive in comfort with professional, precision window tinting that lasts."
@@ -49,14 +49,8 @@ export default function LandingPage() {
         { text: "Book Your Tint", href: "#booking" },
         { text: "Get a Quote", href: "#contact" },
       ]}
-      carouselItems={[
-        { id: "h1", imageSrc: "http://img.b2bpic.net/free-photo/closeup-shot-door-handle-modern-red-car_181624-12744.jpg", imageAlt: "luxury sports car dark studio" },
-        { id: "h2", imageSrc: "http://img.b2bpic.net/free-photo/person-working-car-wrapping_23-2149342621.jpg", imageAlt: "window tinting professional finish" },
-        { id: "h3", imageSrc: "http://img.b2bpic.net/free-photo/groom-bride-sitting-red-vintage-car_181624-30620.jpg", imageAlt: "car window tinting service professional" },
-        { id: "h4", imageSrc: "http://img.b2bpic.net/free-photo/taxi-driver-getting-ready-customer_23-2149273201.jpg", imageAlt: "luxury car rainy night" },
-        { id: "h5", imageSrc: "http://img.b2bpic.net/free-photo/direction-wheel-speedometer-black-car_114579-6113.jpg", imageAlt: "high performance car detail" },
-        { id: "h6", imageSrc: "http://img.b2bpic.net/free-photo/car-buyer-choosing-his-favorite-vehicle-car-dealership_342744-715.jpg", imageAlt: "professional window tint shop" },
-      ]}
+      imageSrc="http://img.b2bpic.net/free-photo/closeup-shot-door-handle-modern-red-car_181624-12744.jpg"
+      imageAlt="luxury sports car dark studio"
       tagIcon={Star}
     />
   </div>
